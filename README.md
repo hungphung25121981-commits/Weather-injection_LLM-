@@ -22,7 +22,7 @@ Mô hình phân loại mỗi câu đầu vào thành 1 trong 3 lớp:
 ## Cấu trúc thư mục
 
 ```text
-Weather_chatbot_SLM/
+Weather-injection_LLM-/
 ├── src/
 │   ├── guardrail_onnx/                  # File model & tokenizer (tải từ DagsHub, không push lên Git)
 │   │   ├── model.onnx
@@ -44,16 +44,20 @@ Dự án dùng [`uv`](https://docs.astral.sh/uv/) để quản lý môi trườn
 
 1. **Clone repository và cài đặt dependencies:**
    ```bash
-   git clone https://github.com/hungphung25121981-commits/Weather-injection_LLM-.git
+   git clone [https://github.com/hungphung25121981-commits/Weather-injection_LLM-.git](https://github.com/hungphung25121981-commits/Weather-injection_LLM-.git)
    cd Weather-injection_LLM-
    uv sync
    ```
 
 2. **Tải model ONNX và tokenizer từ DagsHub:**
    ```bash
-   uv run --with dvc dvc get https://dagshub.com/hungphung25121981-commits/Weather_chatbot_SLM guardrail_onnx -o ./src/guardrail_onnx
+   uv run --with dvc dvc get [https://dagshub.com/HPFLU/Weather_chatbot_SLM](https://dagshub.com/HPFLU/Weather_chatbot_SLM) guardrail_onnx -o ./src/guardrail_onnx
    ```
-  
+   *(Nếu repo DagsHub đang để chế độ Private, đăng nhập và tải bằng lệnh sau)*:
+   ```bash
+   uv run --with dagshub dagshub login
+   uv run --with dagshub dagshub download HPFLU/Weather_chatbot_SLM guardrail_onnx ./src/guardrail_onnx
+   ```
 
 ## Chạy thử suy luận (Inference)
 
