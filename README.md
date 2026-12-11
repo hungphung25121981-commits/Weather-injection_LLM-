@@ -51,13 +51,9 @@ Dự án dùng [`uv`](https://docs.astral.sh/uv/) để quản lý môi trườn
 
 2. **Tải model ONNX và tokenizer từ DagsHub:**
    ```bash
-   uv run --with dvc dvc get [https://dagshub.com/HPFLU/Weather_chatbot_SLM](https://dagshub.com/HPFLU/Weather_chatbot_SLM) guardrail_onnx -o ./src/guardrail_onnx
+   uv run --with dvc dvc get https://dagshub.com/HPFLU/Weather_chatbot_SLM guardrail_onnx -o ./src/guardrail_onnx
    ```
-   *(Nếu repo DagsHub đang để chế độ Private, đăng nhập và tải bằng lệnh sau)*:
-   ```bash
-   uv run --with dagshub dagshub login
-   uv run --with dagshub dagshub download HPFLU/Weather_chatbot_SLM guardrail_onnx ./src/guardrail_onnx
-   ```
+   
 
 ## Chạy thử suy luận (Inference)
 
