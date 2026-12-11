@@ -44,16 +44,16 @@ Dự án dùng [`uv`](https://docs.astral.sh/uv/) để quản lý môi trườn
 
 1. **Clone repository và cài đặt dependencies:**
    ```bash
-   git clone [[https://github.com/](https://github.com/hungphung25121981-commits/Weather-injection_LLM-)]<github-username>/Weather_chatbot_SLM.git
-   cd Weather_chatbot_SLM
+   git clone https://github.com/hungphung25121981-commits/Weather-injection_LLM-.git
+   cd Weather-injection_LLM-
    uv sync
    ```
 
 2. **Tải model ONNX và tokenizer từ DagsHub:**
    ```bash
-   uv run --with dvc dvc get [https://dagshub.com/](https://dagshub.com/)<dagshub-username>/<ten-repo-dagshub> <ten_thu_muc_model> -o ./src/guardrail_onnx
+   uv run --with dvc dvc get https://dagshub.com/hungphung25121981-commits/Weather_chatbot_SLM guardrail_onnx -o ./src/guardrail_onnx
    ```
-   *(Nếu repo DagsHub để chế độ Private, chạy `uv run --with dagshub dagshub login` trước khi tải).*
+  
 
 ## Chạy thử suy luận (Inference)
 
