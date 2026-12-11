@@ -44,7 +44,7 @@ Dự án dùng [`uv`](https://docs.astral.sh/uv/) để quản lý môi trườn
 
 1. **Clone repository và cài đặt dependencies:**
    ```bash
-   git clone [https://github.com/](https://github.com/)<github-username>/Weather_chatbot_SLM.git
+   git clone [[https://github.com/](https://github.com/hungphung25121981-commits/Weather-injection_LLM-)]<github-username>/Weather_chatbot_SLM.git
    cd Weather_chatbot_SLM
    uv sync
    ```
